@@ -1,0 +1,11 @@
+spring.application.name=task-manager
+
+spring.datasource.url=
+spring.datasource.driver-class-name=
+spring.datasource.username=
+spring.datasource.password=
+
+spring.sql.init.mode=always
+
+# JWT
+jwt.secret=
